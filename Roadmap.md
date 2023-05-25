@@ -8,11 +8,11 @@ Plan-belt is a set of planning/GIS/spatial analysis tools for anyone to use.
 * Isochrones module: refactor isochrone from new LTS repo or from network routing. Decision: network_routing (pandana network based) or simpler pg_routing command used in LTS repo?
 * Conflate module: document and expand. 
 
-## Midterm (July - December 2023)
+## Midterm (July - September 2023)
 * Census module: Decision: tidycensus wrapped in Python, or build out Census module using raw census API. New CTPP API also perhaps of use or to be incorporated.
 * 
 
-## Long term (Beyond December 2023)
+## Long term (Beyond October 2023)
 * Automap: build module to automatically produce maps using QGIS api. Roll into command line tools. 
 * Indesign or Scribus tools: module to generate Indesign templates with some ease, or based on formatted words docs. 
 
